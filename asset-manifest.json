@@ -1,0 +1,52 @@
+{
+  "project": "GODS VS EVIL",
+  "format": "glTF 2.0 binary (GLB)",
+  "branch": "main",
+  "assets": {
+    "athena": {
+      "file": "athena.glb",
+      "url": "https://raw.githubusercontent.com/rohitnarkar27-max/gods-vs-evil-character-assets/main/athena.glb",
+      "animationCount": 9,
+      "animations": [
+        "Agree_Gesture",
+        "Attack",
+        "Dead",
+        "Run_03",
+        "Running",
+        "Skill_03",
+        "Triple_Combo_Attack",
+        "Walking",
+        "Walking_Woman"
+      ],
+      "idleClipAvailable": false
+    },
+    "ares": {
+      "file": "ares.glb",
+      "url": "https://raw.githubusercontent.com/rohitnarkar27-max/gods-vs-evil-character-assets/main/ares.glb",
+      "animationCount": 12,
+      "animations": [
+        "Arise",
+        "Attack",
+        "BeHit_FlyUp",
+        "Boxing_Practice",
+        "Casual_Walk",
+        "Dead",
+        "Idle",
+        "Run_03",
+        "Running",
+        "Skill_01",
+        "Skill_03",
+        "Triple_Combo_Attack",
+        "Walking"
+      ],
+      "excludeFromGameplay": [
+        "Boxing_Practice"
+      ]
+    }
+  },
+  "notes": [
+    "Both GLBs include their own skeletons, meshes, materials, embedded textures, and weapon attachments.",
+    "Load each GLB once and use one AnimationMixer per character.",
+    "The GLB binaries must be uploaded to the repository root before the raw URLs return the models."
+  ]
+}
